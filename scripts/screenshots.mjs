@@ -19,8 +19,12 @@ async function capture(name, region) {
     path: join(staging, file),
     animations: 'disabled',
     scale: 'css',
-    // Keep the dimmed backdrop out of the corners of cropped forms.
-    style: 'dialog { border-radius: 0 !important; }',
+    // Extend the sidebar for full-page shots and crop forms without backdrop corners.
+    style: `
+      .shell { position: relative; }
+      aside { position: absolute; }
+      dialog { border-radius: 0 !important; }
+    `,
   });
   files.push(file);
   console.log('Captured', file);

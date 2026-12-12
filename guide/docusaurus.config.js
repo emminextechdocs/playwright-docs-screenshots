@@ -1,5 +1,6 @@
 export default {
   title: 'ProjectHub Docs',
+  favicon: 'projecthub.svg',
   url: 'http://127.0.0.1:3000',
   baseUrl: '/',
   onBrokenLinks: 'throw',
