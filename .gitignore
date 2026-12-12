@@ -1,0 +1,8 @@
+node_modules/
+app/dist/
+guide/build/
+guide/.docusaurus/
+.DS_Store
+.screenshot-*/
+*.log
+test-results/
